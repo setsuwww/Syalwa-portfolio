@@ -3,7 +3,7 @@ import { setupAnimations } from "../lib/gsap";
 
 const data = {
   name: ["Syalwa", "Nabila", "Raihan"],
-  role: "Creative & Digital Enthusiast",
+  role: "Marketing & Administrative ",
   intro:
     "Aku suka mengubah ide yang masih berantakan jadi karya yang rapi dan enak dilihat.",
 };

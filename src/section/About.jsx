@@ -3,13 +3,13 @@ import { setupAnimations } from "../lib/gsap";
 
 const data = {
   about: [
-    "Halo, aku Syalwa Nabila Raihan. Aku senang belajar hal baru, terutama yang menggabungkan kreativitas dan teknologi.",
-    "Di luar pekerjaan, aku biasanya membaca, mendengarkan musik, atau mencari kafe baru untuk mengerjakan proyek berikutnya.",
+    "Halo, aku Syalwa Nabila Raihan, lulusan SMA dengan jurusan Ilmu Pengetahuan Alam yang memiliki pengalaman menjadi tim Marketing dan Personal Assistant (PA).",
+    "Memiliki kemampuan dasar mengoperasikan Microsoft Word dan Excel, terbiasa membuat laporan keuangan bulanan, mengatur jadwal harian, bernegosiasi dengan client atau nasabah, mengatur penjualan import, serta bekerja sama dalam kelompok dengan baik.",
   ],
   facts: [
     { label: "Berbasis di", value: "Indonesia" },
-    { label: "Fokus", value: "Desain & pengembangan web" },
-    { label: "Bahasa", value: "Indonesia, Inggris" },
+    { label: "Fokus", value: "Marketing & PA" },
+    { label: "Bahasa", value: "Indonesia" },
   ],
 };
 
